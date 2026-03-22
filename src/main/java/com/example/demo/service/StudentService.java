@@ -8,7 +8,7 @@ public class StudentService {
 
     public Student getStudentById(int id) {
         if (id == 1) {
-            return new Student(1, "Rohith");
+            return new Student(1, "Shruthi");
         } else {
             return null;
         }
